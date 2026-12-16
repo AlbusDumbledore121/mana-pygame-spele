@@ -29,12 +29,3 @@ Projektam izvēlējos MIT licenci, jo tā ir vienkārša un ļauj citiem cilvēk
 
 Uzskatu, ka tā ir laba izvēle, jo vēlos, lai citi cilvēki varētu mācīties no mana darba un izmantot to savos projektos, saglabājot autora un licences informāciju.
 
-## Datu drošība
-
-Mana spēle nevāc un neuzglabā lietotāju personas datus, piemēram, vārdus, e-pasta adreses vai paroles.
-
-Es ievēroju lietotāju privātumu, jo spēle neprasa ievadīt personīgu informāciju un neizplata lietotāju datus trešajām personām.
-
-## Autors
-
-Izveidots kā personīgs programmēšanas projekts, izmantojot Python un Pygame.
