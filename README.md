@@ -8,8 +8,8 @@ Projekta mērķis ir praktiski pielietot programmēšanas zināšanas un izveido
 
 ## Izmantotās tehnoloģijas
 
-- Python – programmēšanas valoda.
-- Pygame – bibliotēka spēles izstrādei.
+ Python  programmēšanas valoda.
+ Pygame  bibliotēka spēles izstrādei.
 
 ## Spēles palaišana
 
