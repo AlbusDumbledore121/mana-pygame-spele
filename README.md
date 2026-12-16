@@ -17,9 +17,7 @@ Projekta mērķis ir praktiski pielietot programmēšanas zināšanas un izveido
 2. Pārliecinies, ka datorā ir instalēts Python.
 3. Instalē Pygame bibliotēku:
 
-   ```bash
    pip install pygame
-   ```
 
 4. Palaid spēles galveno Python failu.
 
