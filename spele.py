@@ -1,11 +1,3 @@
-# ==============================================================================
-# MONĒTU VĀCĒJS v0.1 (Sākuma spēle 10. klasei ar Pygame)
-# ==============================================================================
-# Pirms palaišanas terminālī uzinstalē pygame:
-#     python -m pip install pygame
-# Vadība: bultiņu taustiņi (← ↑ ↓ →). Mērķis: savākt dzeltenās monētas!
-# ==============================================================================
-
 import pygame
 import random
 
